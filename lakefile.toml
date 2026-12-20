@@ -1,0 +1,33 @@
+name = "TasepSchubert"
+defaultTargets = ["TasepSchubert"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.mathlibStandardSet = true
+
+# Same Mathlib commit as the Stacks project (and `lean-toolchain`).
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "6c9a0a07bbbce9b0205b16c83a17b8458f4bcdf9" # last Mathlib commit on v4.36.0 (parent of the v4.37.0-rc1 bump)
+
+# The Stacks project in Lean; this formalization uses its `StacksFrontier` library.
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks"
+rev = "ea58435651f8d008abd1b5ec5e534e75a56957bb"
+
+[[lean_lib]]
+name = "TasepSchubert"
+
+# The comparator pair. Deliberately NOT in defaultTargets: `Challenge` carries a
+# permanent `sorry` (its statements are the artifact), and `lake lint` derives its
+# scope from the default targets. The comparator builds both modules itself.
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

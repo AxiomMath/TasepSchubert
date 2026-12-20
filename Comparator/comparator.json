@@ -1,0 +1,21 @@
+{
+    "challenge_module": "Challenge.Basic",
+    "solution_module": "Solution.Basic",
+    "theorem_names": [
+        "TasepSchubert.Challenge.thm_main",
+        "TasepSchubert.Challenge.cor_lw",
+        "TasepSchubert.Challenge.thm_marks",
+        "TasepSchubert.Challenge.prop_formula",
+        "TasepSchubert.Challenge.prop_full",
+        "TasepSchubert.Challenge.lem_dd",
+        "TasepSchubert.Challenge.lem_tower",
+        "TasepSchubert.Challenge.lem_effect",
+        "TasepSchubert.Challenge.lem_eta"
+    ],
+    "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+    ],
+    "enable_nanoda": true
+}
